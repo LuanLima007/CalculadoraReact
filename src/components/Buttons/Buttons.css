@@ -1,0 +1,41 @@
+.buttons {
+    font-size: 28px;
+    height: 80px;
+    width: 25%;
+    background-color: #333333;
+    color: #fff;
+    text-align: center;
+    border: 1px solid #222;
+    cursor: pointer;
+    transition: background 0.2s;
+    outline: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.buttons:hover {
+    background-color: #444;
+}
+
+.buttons:active {
+    background-color: #555;
+}
+
+.operation {
+    color: #FFF;
+    background-color: #f1a33c;
+    font-weight: bold;
+}
+
+.operation:hover {
+    background-color: #ffb84d;
+}
+
+.double {
+    width: 50%;
+}
+
+.triple {
+    width: 75%;
+}
